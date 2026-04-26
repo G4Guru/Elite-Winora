@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Elite Winora - Contact</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Roboto:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border" style="width: 3rem; height: 3rem; color: #063970;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid position-relative p-0">
+        <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
+            <a href="" class="navbar-brand p-0">
+                <img src="img/logo.png" alt="Logo" class="img-fluid" style="max-height: 130px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="fa fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="game.html" class="nav-item nav-link">Games</a>
+                    <a href="contact.html" class="nav-item nav-link active">Contact Us</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Header Start -->
+        <div class="container-fluid bg-breadcrumb">
+            <div class="container text-center py-5" style="max-width: 900px;">
+                <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Contact</h4>
+            </div>
+        </div>
+        <!-- Header End -->
+    </div>
+    <!-- Navbar & Hero End -->
+
+    <!-- Contact Start -->
+    <div class="container-fluid contact py-5" style="background: linear-gradient(90deg, #063970 0%, #ef61d8 100%);">
+        <div class="container py-5 d-flex justify-content-center">
+            <div class="col-xl-6">
+                <div class="wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="bg-dark p-5 rounded h-100">
+                        <h4 style="color: #d76d33;">Send Your Message</h4>
+                        <form id="contactForm">
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control border-0" id="name"
+                                            placeholder="Your Name">
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control border-0" id="email"
+                                            placeholder="Your Email">
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="form-floating">
+                                        <input type="phone" class="form-control border-0" id="phone"
+                                            placeholder="Phone">
+                                        <label for="phone">Your Phone</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control border-0" id="subject"
+                                            placeholder="Subject">
+                                        <label for="subject">Subject</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control border-0" placeholder="Leave a message here"
+                                            id="message" style="height: 160px"></textarea>
+                                        <label for="message">Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary w-100 py-3">Send Message</button>
+                                </div>
+                                <div class="col-12">
+                                    <div id="formAlert" class="mt-3 text-center"></div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer py-5 bg-dark wow fadeIn" data-wow-delay="0.2s">
+        <div class="container py-5"
+            style="border-top: 1px solid rgba(255, 255, 255, 0.08); border-bottom: 1px solid rgba(255,255,255,0.08);">
+            <div class="row g-5 align-items-start">
+                <!-- Logo Column -->
+                <div class="col-12 col-md-6 col-lg-4 text-center text-lg-center">
+                    <div class="footer-item">
+                        <a href="index.html">
+                            <img src="img/logo.png" alt="Logo" class="img-fluid" style="max-height: 300px;">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Support Links -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="footer-item">
+                        <h4 class="mb-4" style="color: #ef61d8;">Quick Links</h4>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="index.html"><i class="fas fa-angle-right me-2"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-angle-right me-2"></i> About Us</a></li>
+                            <li><a href="game.html"><i class="fas fa-angle-right me-2"></i> Our Games</a></li>
+                            <li><a href="contact.html"><i class="fas fa-angle-right me-2"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="footer-item">
+                        <h4 class="mb-4" style="color: #ef61d8;">Contact Info</h4>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-map-marker-alt me-3" style="color: #063970;"></i>
+                            <p class="text-white mb-0">789 Great Lakes Blvd, Detroit, MI, United States, Michigan</p>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-envelope me-3" style="color: #063970;"></i>
+                            <p class="text-white mb-0">elitewinora@outlook.com</p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-firefox-browser me-3" style="color: #063970;"></i>
+                            <p class="text-white mb-0">elitewinora.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-md-0">
+                    <span class="text-body"><a href="#" class="border-bottom text-white"><i
+                                class="fas fa-copyright text-light me-2"></i>Elite Winora</a>, All right reserved.</span>
+                </div>
+                <div class="col-md-6 text-center text-md-end text-body">
+                    <!-- Designed By <a class="border-bottom text-white" href="#">AhmerNadeem</a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+    <script>
+        (function () {
+            emailjs.init("wFjbuVHRjYZYZqqMs");
+        })();
+    </script>
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const alertBox = document.getElementById("formAlert");
+            alertBox.innerHTML = "Sending message...";
+            alertBox.className = "text-warning";
+
+            const templateParams = {
+                from_name: document.getElementById("name").value,
+                from_email: document.getElementById("email").value,
+                phone: document.getElementById("phone").value,
+                subject: document.getElementById("subject").value,
+                message: document.getElementById("message").value,
+                to_email: "kingmilano231@gmail.com"
+            };
+
+            emailjs.send(
+                "service_vi4cubh",
+                "template_b306ier",
+                templateParams
+            )
+                .then(function () {
+                    alertBox.innerHTML = "Message sent successfully.";
+                    alertBox.className = "text-primary";
+                    document.getElementById("contactForm").reset();
+                })
+                .catch(function () {
+                    alertBox.innerHTML = "Message not sent.";
+                    alertBox.className = "text-danger";
+                });
+        });
+    </script>
+</body>
+
+</html>
